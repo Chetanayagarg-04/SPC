@@ -1,0 +1,48 @@
+PRACTICAL 23
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Chetanaya Garg | Roll No. 2610991069 | Group G-10
+Course  : B.E. (CSE), Sem 1, Chitkara University, Punjab
+Faculty : Dr. Sunil Gupta
+
+AIM
+---
+Given an array of integers, find all duplicates in the array.
+
+TOPIC
+-----
+Duplicate elements in an array
+
+CONCEPT USED
+------------
+Array traversal, nested loops.
+
+THEORY
+------
+Duplicates are found by comparing every element with the elements after it using nested loops.
+
+ALGORITHM / STEPS
+-----------------
+1. Read the array.
+2. For each element not already marked visited, compare with all later elements and mark equal ones as visited.
+3. If at least one match is found, print the element once as a duplicate.
+4. If none is found, report no duplicates.
+
+KEY POINTS / SYNTAX USED
+------------------------
+Array traversal, nested loops, comparison.
+
+INPUT / OUTPUT
+--------------
+The program takes input from the user at run time; the output screenshot is in the PDF practical file.
+
+RESULT / CONCLUSION
+-------------------
+All duplicate elements of the array were found.
+
+DETAILS
+-------
+Source file : Practical_23.c
+Tools       : Code::Blocks / GCC
+How to run  : gcc Practical_23.c -o practical_23   then   ./practical_23
+Output      : Screenshot is included in the PDF practical file in the root folder.

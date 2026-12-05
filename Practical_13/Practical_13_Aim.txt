@@ -1,0 +1,47 @@
+PRACTICAL 13
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Chetanaya Garg | Roll No. 2610991069 | Group G-10
+Course  : B.E. (CSE), Sem 1, Chitkara University, Punjab
+Faculty : Dr. Sunil Gupta
+
+AIM
+---
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+TOPIC
+-----
+Count and reverse digits
+
+CONCEPT USED
+------------
+Loops, modulus and division operators.
+
+THEORY
+------
+Digits of a number are separated with % 10 and / 10. Counting the loop iterations gives the digit count and building a new number gives the reverse.
+
+ALGORITHM / STEPS
+-----------------
+1. Read a number.
+2. Repeat: take last digit, count it, add it to the reversed number, remove the digit.
+3. Print the count of digits and the reversed number.
+
+KEY POINTS / SYNTAX USED
+------------------------
+Loops, modulus and division operators.
+
+INPUT / OUTPUT
+--------------
+The program takes input from the user at run time; the output screenshot is in the PDF practical file.
+
+RESULT / CONCLUSION
+-------------------
+The digits were counted and the number was reversed.
+
+DETAILS
+-------
+Source file : Practical_13.c
+Tools       : Code::Blocks / GCC
+How to run  : gcc Practical_13.c -o practical_13   then   ./practical_13
+Output      : Screenshot is included in the PDF practical file in the root folder.

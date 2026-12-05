@@ -1,0 +1,52 @@
+PRACTICAL 17
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Chetanaya Garg | Roll No. 2610991069 | Group G-10
+Course  : B.E. (CSE), Sem 1, Chitkara University, Punjab
+Faculty : Dr. Sunil Gupta
+
+AIM
+---
+Write the program to print a 6 x 6 multiplication table pattern.
+
+TOPIC
+-----
+Multiplication table pattern
+
+CONCEPT USED
+------------
+Nested loop .
+
+THEORY
+------
+A multiplication table is printed with two nested loops where each cell is i * j.
+
+ALGORITHM / STEPS
+-----------------
+1. Outer loop i from 1 to 6.
+2. Inner loop j from 1 to 6.
+3. Print i * j separated by tabs; new line after each row.
+
+KEY POINTS / SYNTAX USED
+------------------------
+Nested loops, formatted output.
+
+SAMPLE OUTPUT (program run)
+---------------------------
+   1   2   3   4   5   6
+   2   4   6   8  10  12
+   3   6   9  12  15  18
+   4   8  12  16  20  24
+   5  10  15  20  25  30
+   6  12  18  24  30  36
+
+RESULT / CONCLUSION
+-------------------
+A 6 x 6 multiplication table was printed.
+
+DETAILS
+-------
+Source file : Practical_17.c
+Tools       : Code::Blocks / GCC
+How to run  : gcc Practical_17.c -o practical_17   then   ./practical_17
+Output      : Screenshot is included in the PDF practical file in the root folder.

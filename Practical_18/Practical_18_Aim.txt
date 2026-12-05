@@ -1,0 +1,47 @@
+PRACTICAL 18
+============================================================
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Chetanaya Garg | Roll No. 2610991069 | Group G-10
+Course  : B.E. (CSE), Sem 1, Chitkara University, Punjab
+Faculty : Dr. Sunil Gupta
+
+AIM
+---
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+TOPIC
+-----
+Fibonacci, even sum and jump statements
+
+CONCEPT USED
+------------
+Loops, break, continue, goto.
+
+THEORY
+------
+break exits a loop immediately, continue skips the current iteration and goto jumps to a labelled statement.
+
+ALGORITHM / STEPS
+-----------------
+1. (a) Print the first 10 Fibonacci numbers.
+2. (b) Read N and add all even numbers up to N.
+3. (c) Use continue to skip 2, break to stop at 4 and goto to repeat a print up to 3.
+
+KEY POINTS / SYNTAX USED
+------------------------
+for loop, break, continue, goto and label.
+
+INPUT / OUTPUT
+--------------
+The program takes input from the user at run time; the output screenshot is in the PDF practical file.
+
+RESULT / CONCLUSION
+-------------------
+Fibonacci numbers, sum of evens and the effect of break/continue/goto were demonstrated.
+
+DETAILS
+-------
+Source file : Practical_18.c
+Tools       : Code::Blocks / GCC
+How to run  : gcc Practical_18.c -o practical_18   then   ./practical_18
+Output      : Screenshot is included in the PDF practical file in the root folder.
